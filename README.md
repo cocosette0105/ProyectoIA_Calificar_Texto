@@ -484,29 +484,9 @@ Este proyecto fue desarrollado con fines académicos.
 
 ---
 
-## Checklist de Entrega
 
-### Componentes Completados
 
-- [x] Código fuente completo y organizado
-- [x] Modelo entrenado con F1-Score ≥ 0.8 (95.21%)
-- [x] GUI funcional y accesible
-- [x] Base de datos SQLite implementada
-- [x] Matriz de confusión generada
-- [x] Reporte de clasificación completo
-- [x] Documentación completa (README.md)
-- [x] requirements.txt actualizado
-- [x] .gitignore configurado
-- [ ] Repositorio Git creado
-- [ ] Código subido a GitHub/GitLab
 
-### Instrucciones de Entrega
-
-1. Crear repositorio en GitHub/GitLab
-2. Subir todo el código del proyecto
-3. Entregar enlace del repositorio
-
----
 
 ## Resumen Ejecutivo
 
